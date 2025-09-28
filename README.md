@@ -1,4 +1,4 @@
-# Comprehensive Machine Learning Pipeline for Heart Disease Prediction
+﻿# Comprehensive Machine Learning Pipeline for Heart Disease Prediction
 
 ![Python 3.9+](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
@@ -81,8 +81,8 @@ To replicate this analysis, please follow these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/ahmednegmtech/Heart-Disease-Project.git](https://github.com/ahmednegmtech/Heart-Disease-Prediction-Project.git)
-    cd Heart-Disease-Prediction-Project
+    git clone [https://github.com/ahmednegmtech/Heart-Disease-Project.git](https://github.com/ahmednegmtech/Heart-Disease-Project.git)
+    cd Heart-Disease-Project
     ```
 2.  **Create and Activate a Virtual Environment:**
     ```bash
@@ -98,3 +98,4 @@ To replicate this analysis, please follow these steps:
     ```bash
     jupyter lab
     ```
+
