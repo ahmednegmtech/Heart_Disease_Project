@@ -5,7 +5,7 @@
 
 A complete, end-to-end data science project that predicts the likelihood of heart disease using the UCI Heart Disease dataset. This repository showcases a full project lifecycle from data cleaning and exploratory data analysis to feature engineering, model comparison, and hyperparameter tuning.
 
-![Final ROC Curve Comparison]('../results/roc_curve_comparison.png')
+![Final ROC Curve Comparison](results/roc_curve_comparison.png)
 
 ---
 
@@ -81,8 +81,8 @@ To replicate this analysis, please follow these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/YourUsername/YourRepoName.git](https://github.com/YourUsername/YourRepoName.git)
-    cd YourRepoName
+    git clone [https://github.com/ahmednegmtech/Heart-Disease-Project.git](https://github.com/ahmednegmtech/Heart-Disease-Prediction-Project.git)
+    cd Heart-Disease-Prediction-Project
     ```
 2.  **Create and Activate a Virtual Environment:**
     ```bash
