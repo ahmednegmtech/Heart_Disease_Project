@@ -81,7 +81,7 @@ To replicate this analysis, please follow these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/ahmednegmtech/Heart-Disease-Project.git](https://github.com/ahmednegmtech/Heart-Disease-Project.git)
+    git clone [https://github.com/negm.ai/Heart-Disease-Project.git](https://github.com/negm.ai/Heart-Disease-Project.git)
     cd Heart-Disease-Project
     ```
 2.  **Create and Activate a Virtual Environment:**
